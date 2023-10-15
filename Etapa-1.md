@@ -20,7 +20,7 @@ Link: https://github.com/ChusitooXDuwu/Agenda2030-G5/blob/main/Etapa%201/PROY1_A
 ### Video
 A continuación encontramos el link del video 
 
-Link:
+Link: https://youtu.be/3z7cyZ-CSbQ
 
 ### Predicción de los datos
 Se puede encontrar en el repositorio dentro de la carpeta data en la carpeta de Etapa 1.
