@@ -26,4 +26,5 @@ Link:
 Se puede encontrar en el repositorio dentro de la carpeta data en la carpeta de Etapa 1.
 
 Link csv: https://github.com/ChusitooXDuwu/Agenda2030-G5/blob/main/Etapa%201/data/resultado_prediccion(csv).csv
+
 Link xlsx: https://github.com/ChusitooXDuwu/Agenda2030-G5/blob/main/Etapa%201/data/resultado_prediccion(xlsx).xlsx
