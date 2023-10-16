@@ -10,7 +10,7 @@ A continuación, listan cada uno de los entregables.
 ### Documento
 Lo podemos encontrar en el repositorio dentro de la carpeta de Etapa 1.
 
-Link: https://github.com/ChusitooXDuwu/Agenda2030-G5/blob/main/Etapa%201/
+Link: https://github.com/ChusitooXDuwu/Agenda2030-G5/blob/main/Etapa%201/Agenda%202030%20-%20Etapa%201.pdf
 
 ### Modelos analíticos desarrollados
 Podemos encontrar el jupyter notebook en el repositorio dentro de la carpeta de Etapa 1.
