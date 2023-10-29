@@ -25,3 +25,9 @@ A continuación encontramos el link del video
 Link:
 
 ### Aplicación
+Para correr el back ir a `Etapa 2/back` y correr el siguiente comando: 
+*  `unicorn main:app --reload` este comando ejecuta el back desarrollado con el framework de FastAPI
+
+Para correr el front ir a `Etapa 2/front` y correr los siguientes comandos:
+* `npm install` este comando instala las dependencias necesarias para porder ejecutar la aplicación
+* `npm start` este comando ejecuta la aplicación desarrollada con el framework de React
