@@ -17,7 +17,7 @@ A continuación, listan cada uno de los entregables.
 ### Documento
 Lo podemos encontrar en el repositorio dentro de la carpeta de Etapa 2.
 
-Link: 
+Link: https://github.com/ChusitooXDuwu/Agenda2030-G5/blob/main/Etapa%202/Agenda%202023%20Etapa%202.pdf
 
 ### Video
 A continuación encontramos el link del video 
