@@ -22,7 +22,7 @@ Link:
 ### Video
 A continuación encontramos el link del video 
 
-Link: https://youtu.be/S1loAkYCdRw
+Link: https://youtu.be/opYHMpAcVi8
 
 ### Aplicación
 Para correr el back ir a `Etapa 2/back` y correr el siguiente comando: 
